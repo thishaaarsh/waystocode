@@ -1,0 +1,60 @@
+[
+  { "id": "two-sum", "title": "Two Sum", "topic": "Arrays", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/two-sum/", "tags": ["hash-map", "array"] },
+  { "id": "best-time-to-buy-sell", "title": "Best Time to Buy and Sell Stock", "topic": "Arrays", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/", "tags": ["array", "sliding-window"] },
+  { "id": "contains-duplicate", "title": "Contains Duplicate", "topic": "Arrays", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/", "tags": ["array", "hash-set"] },
+  { "id": "product-of-array-except-self", "title": "Product of Array Except Self", "topic": "Arrays", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/", "tags": ["array", "prefix-sum"] },
+  { "id": "maximum-subarray", "title": "Maximum Subarray", "topic": "Arrays", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/", "tags": ["array", "kadane"] },
+  { "id": "3sum", "title": "3Sum", "topic": "Arrays", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/3sum/", "tags": ["array", "two-pointer"] },
+  { "id": "container-with-most-water", "title": "Container With Most Water", "topic": "Arrays", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/container-with-most-water/", "tags": ["array", "two-pointer"] },
+  { "id": "trapping-rain-water", "title": "Trapping Rain Water", "topic": "Arrays", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/", "tags": ["array", "two-pointer", "stack"] },
+
+  { "id": "valid-anagram", "title": "Valid Anagram", "topic": "Strings", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/", "tags": ["string", "hash-map"] },
+  { "id": "valid-palindrome", "title": "Valid Palindrome", "topic": "Strings", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/", "tags": ["string", "two-pointer"] },
+  { "id": "longest-substring-without-repeating", "title": "Longest Substring Without Repeating Characters", "topic": "Strings", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/", "tags": ["string", "sliding-window"] },
+  { "id": "longest-repeating-char-replacement", "title": "Longest Repeating Character Replacement", "topic": "Strings", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/", "tags": ["string", "sliding-window"] },
+  { "id": "minimum-window-substring", "title": "Minimum Window Substring", "topic": "Strings", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/", "tags": ["string", "sliding-window"] },
+
+  { "id": "valid-parentheses", "title": "Valid Parentheses", "topic": "Stack & Queue", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/", "tags": ["stack"] },
+  { "id": "min-stack", "title": "Min Stack", "topic": "Stack & Queue", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/min-stack/", "tags": ["stack", "design"] },
+  { "id": "evaluate-reverse-polish-notation", "title": "Evaluate Reverse Polish Notation", "topic": "Stack & Queue", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/", "tags": ["stack"] },
+  { "id": "generate-parentheses", "title": "Generate Parentheses", "topic": "Stack & Queue", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/generate-parentheses/", "tags": ["stack", "backtracking"] },
+  { "id": "largest-rectangle-histogram", "title": "Largest Rectangle in Histogram", "topic": "Stack & Queue", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/", "tags": ["stack", "monotone-stack"] },
+
+  { "id": "binary-search", "title": "Binary Search", "topic": "Binary Search", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/binary-search/", "tags": ["binary-search"] },
+  { "id": "search-2d-matrix", "title": "Search a 2D Matrix", "topic": "Binary Search", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/", "tags": ["binary-search", "matrix"] },
+  { "id": "koko-eating-bananas", "title": "Koko Eating Bananas", "topic": "Binary Search", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/", "tags": ["binary-search"] },
+  { "id": "find-minimum-rotated-array", "title": "Find Minimum in Rotated Sorted Array", "topic": "Binary Search", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/", "tags": ["binary-search"] },
+  { "id": "median-two-sorted-arrays", "title": "Median of Two Sorted Arrays", "topic": "Binary Search", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/", "tags": ["binary-search", "divide-conquer"] },
+
+  { "id": "reverse-linked-list", "title": "Reverse Linked List", "topic": "Linked List", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/", "tags": ["linked-list"] },
+  { "id": "merge-two-sorted-lists", "title": "Merge Two Sorted Lists", "topic": "Linked List", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/", "tags": ["linked-list"] },
+  { "id": "linked-list-cycle", "title": "Linked List Cycle", "topic": "Linked List", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/", "tags": ["linked-list", "two-pointer"] },
+  { "id": "reorder-list", "title": "Reorder List", "topic": "Linked List", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/reorder-list/", "tags": ["linked-list"] },
+  { "id": "remove-nth-node-from-end", "title": "Remove Nth Node From End of List", "topic": "Linked List", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/", "tags": ["linked-list", "two-pointer"] },
+  { "id": "merge-k-sorted-lists", "title": "Merge K Sorted Lists", "topic": "Linked List", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/", "tags": ["linked-list", "heap", "divide-conquer"] },
+
+  { "id": "invert-binary-tree", "title": "Invert Binary Tree", "topic": "Trees", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/", "tags": ["tree", "dfs"] },
+  { "id": "maximum-depth-binary-tree", "title": "Maximum Depth of Binary Tree", "topic": "Trees", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/", "tags": ["tree", "dfs"] },
+  { "id": "same-tree", "title": "Same Tree", "topic": "Trees", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/same-tree/", "tags": ["tree", "dfs"] },
+  { "id": "level-order-traversal", "title": "Binary Tree Level Order Traversal", "topic": "Trees", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/", "tags": ["tree", "bfs"] },
+  { "id": "validate-bst", "title": "Validate Binary Search Tree", "topic": "Trees", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/", "tags": ["tree", "dfs"] },
+  { "id": "lowest-common-ancestor-bst", "title": "Lowest Common Ancestor of BST", "topic": "Trees", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/", "tags": ["tree", "dfs"] },
+  { "id": "binary-tree-max-path-sum", "title": "Binary Tree Maximum Path Sum", "topic": "Trees", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/", "tags": ["tree", "dfs"] },
+
+  { "id": "number-of-islands", "title": "Number of Islands", "topic": "Graphs", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/", "tags": ["graph", "dfs", "bfs", "union-find"] },
+  { "id": "clone-graph", "title": "Clone Graph", "topic": "Graphs", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/clone-graph/", "tags": ["graph", "dfs", "bfs"] },
+  { "id": "course-schedule", "title": "Course Schedule", "topic": "Graphs", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/course-schedule/", "tags": ["graph", "topological-sort", "dfs"] },
+  { "id": "pacific-atlantic-water-flow", "title": "Pacific Atlantic Water Flow", "topic": "Graphs", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/pacific-atlantic-water-flow/", "tags": ["graph", "dfs", "bfs"] },
+  { "id": "word-ladder", "title": "Word Ladder", "topic": "Graphs", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/word-ladder/", "tags": ["graph", "bfs"] },
+
+  { "id": "climbing-stairs", "title": "Climbing Stairs", "topic": "Dynamic Programming", "difficulty": "Easy", "points": 1, "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/", "tags": ["dp"] },
+  { "id": "house-robber", "title": "House Robber", "topic": "Dynamic Programming", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/house-robber/", "tags": ["dp"] },
+  { "id": "coin-change", "title": "Coin Change", "topic": "Dynamic Programming", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/coin-change/", "tags": ["dp"] },
+  { "id": "longest-common-subsequence", "title": "Longest Common Subsequence", "topic": "Dynamic Programming", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/", "tags": ["dp", "2d-dp"] },
+  { "id": "longest-increasing-subsequence", "title": "Longest Increasing Subsequence", "topic": "Dynamic Programming", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/", "tags": ["dp", "binary-search"] },
+  { "id": "word-break", "title": "Word Break", "topic": "Dynamic Programming", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/word-break/", "tags": ["dp", "hash-set"] },
+  { "id": "edit-distance", "title": "Edit Distance", "topic": "Dynamic Programming", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/edit-distance/", "tags": ["dp", "2d-dp"] },
+
+  { "id": "find-median-data-stream", "title": "Find Median from Data Stream", "topic": "Heap & Priority Queue", "difficulty": "Hard", "points": 3, "leetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/", "tags": ["heap", "design"] },
+  { "id": "kth-largest-element", "title": "Kth Largest Element in an Array", "topic": "Heap & Priority Queue", "difficulty": "Medium", "points": 2, "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/", "tags": ["heap", "quickselect"] }
+]
